@@ -443,6 +443,8 @@ section{padding:100px 60px}
   transition:transform .4s ease;
 }
 .proj-card-img:hover img{transform:scale(1.04)}
+.proj-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:var(--dark2);color:rgba(255,255,255,.14);font-size:clamp(2rem,5vw,3.6rem);font-weight:800;letter-spacing:-.04em;text-align:center;padding:20px}
+.proj-card-img img{position:relative}
 .proj-overlay{
   position:absolute;inset:0;
   background:linear-gradient(to top, rgba(0,0,0,.72) 0%, rgba(0,0,0,.2) 50%, transparent 100%);
@@ -1088,6 +1090,30 @@ footer{background:var(--dark);padding:60px 60px 40px}
           <div class="proj-info">
             <div class="proj-cat">Shopify · E-commerce</div>
             <div class="proj-name">Oud Vana Online Store</div>
+          </div>
+          <div class="proj-discover">Live Store ↗</div>
+        </div>
+      </a>
+      <a href="https://www.zaachi.in" target="_blank" class="proj-card-img reveal">
+        <div class="proj-fallback">Zaachi Originals</div>
+        <img src="zaachipage.jpeg" alt="Zaachi Originals" onerror="this.remove()">
+        <div class="proj-overlay"></div>
+        <div class="proj-meta">
+          <div class="proj-info">
+            <div class="proj-cat">Shopify · Fashion E-commerce</div>
+            <div class="proj-name">Zaachi Originals Online Store</div>
+          </div>
+          <div class="proj-discover">Live Store ↗</div>
+        </div>
+      </a>
+      <a href="https://www.theaccretia.com" target="_blank" class="proj-card-img reveal">
+        <div class="proj-fallback">Accretia</div>
+        <img src="accretiapage.jpeg" alt="Accretia" onerror="this.remove()">
+        <div class="proj-overlay"></div>
+        <div class="proj-meta">
+          <div class="proj-info">
+            <div class="proj-cat">Shopify · Perfume E-commerce</div>
+            <div class="proj-name">Accretia Online Store</div>
           </div>
           <div class="proj-discover">Live Store ↗</div>
         </div>
