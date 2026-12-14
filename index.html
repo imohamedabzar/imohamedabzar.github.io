@@ -52,12 +52,8 @@ nav.main a:hover{color:#fff}
 .stage::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#000 4%,rgba(0,0,0,.55) 40%,transparent 70%),linear-gradient(to right,rgba(0,0,0,.65),transparent 55%)}
 .hero-eyebrow{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--text3);margin-bottom:26px;display:flex;gap:10px;align-items:center}
 .hero-eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--shop);box-shadow:0 0 12px var(--shop)}
-h1.hero-title{font-family:var(--fd);font-weight:300;font-size:clamp(1.5rem,2.6vw,2.5rem);line-height:1.12;margin-top:22px;letter-spacing:-.035em;color:var(--text2);max-width:1100px}
+h1.hero-title{font-family:var(--fd);font-weight:300;font-size:clamp(2.3rem,5.2vw,5rem);line-height:1.04;letter-spacing:-.035em;color:var(--text2);max-width:1100px}
 h1.hero-title b{font-weight:300;color:#fff}
-.hero-id{display:flex;align-items:flex-end;justify-content:space-between;gap:30px}
-.hero-name{font-family:var(--fd);font-weight:700;font-size:clamp(3.6rem,10.5vw,10rem);line-height:.9;letter-spacing:-.05em;color:#fff}
-.hero-name span{display:block}.hero-name span+span{color:#7d8183}
-.hero-avatar{flex:none;width:clamp(150px,18vw,260px);aspect-ratio:1;border-radius:50%;border:1px solid var(--line2);background:#1a1a1a url(profile.jpeg) 31% 6%/290% no-repeat;margin-right:clamp(0px,4vw,70px);margin-bottom:10px}
 .hero-dl{display:flex;gap:14px;flex-wrap:wrap;flex-basis:100%;margin-top:4px}
 .hero-row{margin-top:44px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
 .hero-sub{font-size:clamp(.9rem,1.1vw,1.02rem);max-width:430px;color:var(--text2);font-weight:400}
@@ -226,12 +222,7 @@ footer{border-top:1px solid var(--line);padding:70px var(--pad) 40px}
 
 /* ABOUT extras */
 .about-grid{display:grid;grid-template-columns:1fr minmax(240px,380px);gap:clamp(28px,5vw,80px);align-items:start}
-.arch{margin:0;aspect-ratio:4/5;border-radius:999px 999px 18px 18px;overflow:hidden;border:1px solid var(--line2);background:var(--bg3)}
-.arch-wrap{position:sticky;top:110px}
-.person{display:flex;align-items:center;gap:16px;margin-top:20px}
-.person .avatar{width:64px;height:64px;border-radius:50%;background:#1a1a1a url(profile.jpeg) 31% 6%/290% no-repeat;border:1px solid var(--line2);flex:none}
-.person b{display:block;font-family:var(--fd);font-weight:500;font-size:1.15rem;color:#fff;letter-spacing:-.02em}
-.person small{display:block;margin-top:4px;font-size:.8rem;line-height:1.5;color:var(--text3)}
+.arch{margin:0;aspect-ratio:4/5;border-radius:999px 999px 18px 18px;overflow:hidden;border:1px solid var(--line2);background:var(--bg3);position:sticky;top:110px}
 .arch img{width:100%;height:100%;object-fit:cover;object-position:24% 30%}
 .facts{margin-top:54px;border-top:1px solid var(--line)}
 .fact{padding:22px 0;border-bottom:1px solid var(--line)}
@@ -269,7 +260,7 @@ footer{border-top:1px solid var(--line);padding:70px var(--pad) 40px}
 .ev b{display:block;font-family:var(--fm);font-weight:400;font-size:.74rem;color:var(--text3);margin-bottom:2px}
 @media(max-width:980px){
   .about-grid,.bw{grid-template-columns:1fr}
-  .arch-wrap{position:static;max-width:340px}
+  .arch{position:static;max-width:340px}
   .bw-panel{display:none}
   .bw-row{grid-template-columns:16px 32px 1fr;padding:24px 14px 24px 0}
   .bw-row .bm{grid-column:3;text-align:left}
@@ -309,7 +300,6 @@ footer{border-top:1px solid var(--line);padding:70px var(--pad) 40px}
   .skills,.acad,.ints,.grid,.fnd,.quid,.book,.lead-grid,.contact,.foot{grid-template-columns:1fr}
   .ints{grid-template-columns:1fr 1fr}
   .scroll-hint{display:none}
-  .hero-avatar{width:84px;margin-right:0}
   .book img{width:200px}
 }
 @media(max-width:560px){.ints{grid-template-columns:1fr}.fnav{grid-template-columns:1fr}.spider a.b{display:none}}
@@ -331,11 +321,8 @@ footer{border-top:1px solid var(--line);padding:70px var(--pad) 40px}
 
 <!-- HERO -->
 <section id="hero">
+  <div class="stage" id="stage" aria-hidden="true"></div>
   <div class="hero-eyebrow"><i></i>Liverpool, England · Open to e-commerce roles</div>
-  <div class="hero-id">
-    <div class="hero-name" aria-label="Mohamed Abzar"><span>Mohamed</span><span>Abzar.</span></div>
-    <span class="hero-avatar" role="img" aria-label="Mohamed Abzar"></span>
-  </div>
   <h1 class="hero-title"><b>Shopify Expert</b><br>&amp; E-commerce Developer<br>with marketing and data skills.</h1>
   <div class="hero-row">
     <p class="hero-sub">Hands-on with Shopify, marketplaces, email and paid ads, and the data behind them. Founder @ NexZen Cart LTD and vibe coder.</p>
@@ -363,9 +350,7 @@ footer{border-top:1px solid var(--line);padding:70px var(--pad) 40px}
             <div class="fact rv"><span class="fl">Hands-on experience with</span><div class="chips big"><span>Big wholesale markets</span><span>Retail markets</span><span>Customer insights</span><span>Email marketing</span><span>Data handling</span></div></div>
           </div>
         </div>
-        <div class="arch-wrap rv">
-          <figure class="arch"><img src="profile.jpeg" alt="Mohamed Abzar" onerror="this.parentNode.remove()"></figure>
-        </div>
+        <figure class="arch rv"><img src="profile.jpeg" alt="Mohamed Abzar" onerror="this.parentNode.remove()"></figure>
       </div>
     </div>
     <div class="stats">
@@ -443,7 +428,7 @@ footer{border-top:1px solid var(--line);padding:70px var(--pad) 40px}
         <li class="bw-row" tabindex="0" data-c="#b9a37e">
           <span class="bar"></span><span class="no">02</span><h3>Master of Computer Science</h3>
           <span class="bm">University of Liverpool<br>2025</span>
-          <div class="detail"><div class="ph-img"><img src="uol2025.jpg" alt="University of Liverpool, 2025" onerror="this.parentNode.classList.add('empty')"><span>University of Liverpool · 2025</span></div>
+          <div class="detail"><div class="ph-img"><img src="uol2025.jpeg" alt="University of Liverpool, 2025" onerror="this.parentNode.classList.add('empty')"><span>University of Liverpool · 2025</span></div>
             <p>Master of Computer Science, University of Liverpool. Graduated 2025.</p></div>
         </li>
       </ul>
